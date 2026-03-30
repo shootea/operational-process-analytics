@@ -1,0 +1,301 @@
+customer_id,customer_name,city,signup_date
+C1,Linda Miller,Moorefort,2025-06-07
+C2,Jesse Murphy,Joelshire,2025-03-30
+C3,Michael Joseph,West Sarah,2024-12-25
+C4,Victoria Simpson,Garymouth,2025-11-23
+C5,Rebecca Glover,South Kristenhaven,2025-09-03
+C6,Alexa Munoz,New Loriburgh,2024-06-08
+C7,Ryan Lewis,North Rebecca,2025-09-30
+C8,Angelica Wyatt,Kelleyburgh,2025-06-15
+C9,Jennifer Cochran,South John,2024-09-07
+C10,George Morales,North Colleentown,2025-10-17
+C11,Kristen Galvan,Murphyburgh,2025-07-23
+C12,Tammy Morgan,South Kerri,2025-11-17
+C13,Connie Rogers,West Joseph,2024-11-22
+C14,Jesse Adkins,Zacharymouth,2024-05-24
+C15,Barbara Clark,Youngchester,2024-06-29
+C16,Heather Gardner,Melindaton,2025-07-12
+C17,Zachary Werner,South Lindsaybury,2024-08-07
+C18,Angela Caldwell,Frankburgh,2025-05-20
+C19,Thomas Johnson,Vazquezland,2024-12-27
+C20,Matthew Huff,Wongview,2024-05-25
+C21,John Huffman,Munozview,2025-03-02
+C22,Susan King,West Traceymouth,2024-03-27
+C23,Michael Gross,Yolandafurt,2025-05-13
+C24,Joseph Hardy,Schultzshire,2025-07-21
+C25,Betty Glenn MD,Williamston,2025-06-16
+C26,Susan Edwards,North Garyfort,2024-10-10
+C27,Lynn Andrews,Feliciaberg,2024-04-04
+C28,Mrs. Crystal Crawford MD,Melissafort,2025-02-13
+C29,Hannah Ferguson,Evansstad,2025-11-27
+C30,Rachel Bishop,West Andreaborough,2024-10-21
+C31,Alex Harmon,Gonzalezburgh,2024-10-29
+C32,Dr. Craig Anderson,Bowmanmouth,2025-06-02
+C33,Tina Ferguson,Marystad,2024-12-16
+C34,Carol Vasquez,West Jimland,2024-11-04
+C35,Miranda Martin,New Elizabethmouth,2025-09-04
+C36,Stacey Henson,Lake Katherine,2026-01-09
+C37,Tiffany Morales,Port Christine,2024-04-26
+C38,Michael Myers,Powellbury,2024-08-25
+C39,Frances Chavez,Jonesbury,2025-08-25
+C40,Kristie Thomas,Meaganfurt,2024-03-24
+C41,Logan Gould,South Douglas,2026-01-08
+C42,Christine Perez,West Christopherstad,2025-02-04
+C43,Tiffany Rosales,Anthonyfort,2024-04-21
+C44,Joshua Rodriguez,Daniellefort,2025-05-07
+C45,Brandon Jones,East Rachelchester,2025-09-02
+C46,Jessica Santiago,Lake Veronicamouth,2025-01-08
+C47,Jared Warren,Vangfort,2025-10-23
+C48,Veronica Payne,Chelseastad,2024-06-05
+C49,Natalie Mendez,Port Richard,2025-07-04
+C50,Maxwell Allen,Mcmahonport,2025-04-21
+C51,Elizabeth Robinson,New Brandon,2024-11-23
+C52,Derek Obrien,Cummingsport,2024-06-23
+C53,Kristina Berry,Brownchester,2024-06-13
+C54,Jeff Huang,New Matthew,2025-12-17
+C55,Arthur Preston,Port Kimberlystad,2025-11-06
+C56,Nicole Wise,Latoyafort,2024-04-10
+C57,Roger Edwards,Josephbury,2025-06-18
+C58,Christopher Powers,Salasfort,2025-04-19
+C59,Dawn Weber,Lauraside,2024-10-23
+C60,Phyllis Miller,Stewartstad,2025-07-26
+C61,Julie Roman,Williamsside,2024-05-16
+C62,James Moyer,Daniellemouth,2025-02-23
+C63,Felicia Ramos,New Ebony,2025-09-15
+C64,Derek Marshall,Susanberg,2025-06-29
+C65,Christopher Gonzalez,East Jessica,2025-03-05
+C66,James Levy,New Jacobchester,2025-09-28
+C67,Jennifer Myers,Lynnville,2024-08-29
+C68,Mrs. Gail Oliver MD,Flemingborough,2024-12-21
+C69,Deborah Lawson,West Nicholasside,2025-11-01
+C70,Anita Harrison,Robinsonmouth,2025-07-07
+C71,Linda Delgado,West Carolynhaven,2024-09-24
+C72,Tina Williams,Vazquezton,2026-01-21
+C73,Carlos Diaz,Richardside,2025-03-10
+C74,April Johnson,Lake Stephen,2025-08-09
+C75,Michael Robinson,South Dawnland,2025-12-25
+C76,Matthew Smith,New Patricia,2024-04-14
+C77,Ricardo Koch,South Gabriel,2024-12-23
+C78,Deanna Murphy,Coreyfort,2025-06-12
+C79,Amy Perez,Cainmouth,2024-05-16
+C80,David Wilkins,South Lauraton,2025-11-28
+C81,Joseph Blackburn,Kevintown,2024-06-15
+C82,Beth Phelps,Ashleyshire,2025-05-23
+C83,Garrett Castro,North Eric,2025-07-10
+C84,Kimberly Ramirez,South Nathanville,2026-02-17
+C85,Frank Cameron,Alexside,2025-01-31
+C86,Jonathan Johnson,Port Alexisshire,2025-10-08
+C87,Victoria Bennett,East Christopherport,2025-07-10
+C88,Leslie Villegas,Joshuabury,2024-09-25
+C89,Amber Medina,Jacksonstad,2025-05-27
+C90,Ashley Baker,Morenomouth,2024-05-21
+C91,Joseph Bird,Duffyshire,2024-10-14
+C92,Cody King,South Jacob,2025-04-09
+C93,Seth Burke,North Scottmouth,2025-12-02
+C94,Dr. Jennifer Kirk,South Josephside,2024-04-22
+C95,Rebecca Riley,South Tara,2024-06-13
+C96,Amber Swanson,Kevinton,2025-01-27
+C97,Anna Johnson,New Catherineborough,2025-08-13
+C98,Edward Keller,Brandonchester,2025-07-30
+C99,Christopher Harvey,South Jennifer,2025-06-20
+C100,James Cobb,Jasonmouth,2024-09-28
+C101,Joshua Brown,West Kaylamouth,2025-12-02
+C102,Brittany Lee,Justinberg,2025-03-24
+C103,Olivia Stevens,Michaelfort,2024-03-14
+C104,Jill Greer,Hughesstad,2024-08-13
+C105,Richard Trevino,West Monique,2025-08-26
+C106,Erika Jackson,New Tanya,2024-06-29
+C107,Bruce Schmidt,Port Roberttown,2026-02-14
+C108,Eric Harris,East Diane,2024-12-06
+C109,Peter Lewis,Christopherside,2024-05-27
+C110,Anna Rodriguez,East Zachary,2025-07-08
+C111,Richard Evans,Lake Meghan,2025-05-19
+C112,Jessica Russell,Josephburgh,2025-03-07
+C113,Barbara Rios,Morsestad,2024-08-04
+C114,Lucas Singleton,Cummingsview,2025-12-02
+C115,Christopher Macias,Port Alan,2024-09-13
+C116,Ashlee Molina,Lake Colleenville,2025-05-13
+C117,Benjamin Brown,Dianeview,2025-01-15
+C118,Johnny Washington,East Natashastad,2024-07-24
+C119,Denise Thomas,Johnsonstad,2025-01-09
+C120,Mark Garcia,Lake Chrisberg,2025-03-20
+C121,Matthew Jackson,South Stephenberg,2025-12-30
+C122,Kristie Hill,New Jerome,2025-09-02
+C123,Christopher Ashley,Elliottview,2025-12-21
+C124,Christina Turner,North Laura,2025-08-15
+C125,James Reed,Lake Courtney,2026-02-08
+C126,Danny Brown,New Kathy,2025-06-13
+C127,Drew George,Kristinview,2024-11-24
+C128,Michelle Mcconnell,Ramosfurt,2025-02-25
+C129,Aaron Conway,Jenniferberg,2024-10-31
+C130,Sarah Maxwell,North Melissa,2025-04-04
+C131,Alexander Wise,Barkerbury,2025-01-11
+C132,Elizabeth Sanders,South Jesusborough,2025-10-11
+C133,Brett Thomas,Steveview,2024-12-18
+C134,Chad Graham,Greenmouth,2025-05-26
+C135,Jessica Cummings,Port Brandonhaven,2025-11-06
+C136,Joseph Mcbride,Hernandezfurt,2025-06-11
+C137,Tina Mitchell,New Robert,2026-02-26
+C138,Glenn Church MD,South Robertbury,2026-03-02
+C139,Mrs. Sara White,West Ariel,2024-11-27
+C140,Rebecca Griffin,South Troy,2025-05-06
+C141,Tracy Wagner,Port Justinshire,2025-06-19
+C142,Melissa Casey,Harrisview,2024-08-27
+C143,Jessica Hartman,South Jason,2025-08-02
+C144,Jonathan Little,Nguyenton,2026-01-12
+C145,Andrea Hansen,South Alyssa,2025-01-08
+C146,Wanda Taylor,Brandyshire,2025-11-03
+C147,Nicholas Hopkins,Briannafurt,2025-12-14
+C148,David Sanders,Michellefurt,2024-03-24
+C149,Christopher Smith,East Ericborough,2024-03-29
+C150,Sarah Richardson,East Shelbyfort,2025-02-05
+C151,Brandon Jones,New Kevin,2025-03-30
+C152,Kristina Lowe,Timothystad,2026-02-03
+C153,Luke Harmon,New Justin,2025-07-06
+C154,Todd Moore,Johnshire,2026-01-18
+C155,Mason Roberts,Brendanshire,2024-06-21
+C156,Mary Fitzgerald,Maldonadostad,2025-10-16
+C157,Kyle Knight,Huntbury,2024-12-01
+C158,Donald Phillips MD,Jasminehaven,2025-09-12
+C159,Melissa Frey,Port Ashleyberg,2024-04-23
+C160,Dr. Kathy Martin,East Moniquefurt,2025-07-08
+C161,William Lopez,North Joy,2024-03-11
+C162,Marie Hernandez,Kellychester,2025-12-21
+C163,James Wilson,West Lawrencetown,2025-06-07
+C164,Sharon Wilson,Mossside,2025-06-27
+C165,Elizabeth Graves,Taraborough,2024-06-22
+C166,Ashley Harvey,Port Annamouth,2025-11-01
+C167,Aaron Perry DDS,Lake Erica,2024-04-12
+C168,Victor Vasquez,Lake Amy,2024-07-06
+C169,Steve Moody,New Donaldhaven,2024-05-22
+C170,Kayla Johnson,North Mary,2024-07-19
+C171,Teresa Castro DVM,West Joeberg,2025-09-01
+C172,Gary Brown,New Kimborough,2025-10-19
+C173,John Fitzpatrick,Ryanport,2025-10-23
+C174,Robert Carter,West Thomas,2024-11-08
+C175,Dr. Kristine Payne,Crystalhaven,2025-03-08
+C176,Devon Cohen,Lisaberg,2024-09-09
+C177,Mary Bryant,East Paulbury,2025-08-06
+C178,Erika Murphy,Jeffreytown,2024-11-18
+C179,Ashley Peterson,Wandaville,2025-05-27
+C180,Gary Chavez,Deleonton,2024-04-29
+C181,Brian Johnson,South Misty,2024-04-02
+C182,Benjamin Ramirez,Lake Gregory,2025-10-30
+C183,Tina Kennedy,Lake Dawnview,2025-12-20
+C184,Larry Bowen,East Williamborough,2025-10-29
+C185,Anna Padilla,New Stephaniefurt,2025-09-07
+C186,Maria Garcia,Hubbardshire,2024-06-20
+C187,Mrs. Christine Goodwin,Isaiahland,2025-10-28
+C188,Joan Sanchez,Pattersonstad,2025-10-04
+C189,Benjamin Fry,Kathrynchester,2024-12-26
+C190,Susan Bishop,Port Robin,2024-07-05
+C191,Scott Turner,West Amandamouth,2025-03-04
+C192,Kimberly Wilson,Jacobfurt,2024-04-17
+C193,Lisa Johnson,Saundersshire,2025-03-02
+C194,Tiffany Edwards,Walshchester,2025-12-14
+C195,Debra Stevens,Roytown,2024-06-13
+C196,Jermaine Brown,Lake Emilyfort,2024-09-18
+C197,Cynthia Lawrence,East Jessicashire,2025-03-20
+C198,Matthew Schaefer,Lake Kevinhaven,2024-03-09
+C199,Javier Lin,East Mark,2025-01-23
+C200,Alexandra Green,East Melissabury,2025-02-21
+C201,Priscilla Smith,New David,2024-03-27
+C202,Amy Kelly,North Carloschester,2024-07-04
+C203,Jessica Hernandez,Lake Marymouth,2024-04-28
+C204,Derek Wang,Port Amyville,2025-08-28
+C205,Jonathan Patterson,Evansville,2024-04-11
+C206,Evan Rogers,North Steven,2024-09-24
+C207,Angela Turner,Rebeccaport,2025-06-13
+C208,Katherine Brown,North Codyview,2025-02-06
+C209,Anne Carter,Port Teresa,2025-06-18
+C210,Sean Thomas,Millerchester,2024-06-27
+C211,Angela Bowman,Port Erinburgh,2025-10-30
+C212,Courtney Winters,Port Cynthia,2025-04-10
+C213,Brian Carter,Port Dylanside,2024-08-02
+C214,Dylan Ho,Craigmouth,2024-12-08
+C215,Zachary Lee,West Mariahaven,2025-12-05
+C216,Adam Beck,New Michael,2024-09-06
+C217,Jaclyn Wheeler,Lake Joyceburgh,2024-09-05
+C218,Jessica James,Scottville,2026-01-13
+C219,Bruce Gregory,Carriechester,2024-04-07
+C220,Billy Castro,Richardburgh,2025-01-17
+C221,Melanie Miller,North Julian,2024-10-12
+C222,Edward Johnson,Port Toni,2025-11-15
+C223,Erica Villa,Lake Michael,2025-11-01
+C224,William Scott,West Lisa,2024-07-13
+C225,Ashley Johnson,Danieltown,2025-02-22
+C226,Anna Smith,Thomastown,2026-02-10
+C227,Daniel Morrison,Port Johnbury,2025-12-06
+C228,Brian Tapia,East Adrienneville,2026-02-28
+C229,Anthony Frazier,Orozcomouth,2025-07-26
+C230,Jonathan Mitchell,Williamsland,2025-06-19
+C231,David Palmer,Lake Christopher,2025-04-28
+C232,Keith Lopez,West Joseph,2024-06-12
+C233,Tiffany Fitzpatrick,New Tiffanystad,2025-04-15
+C234,Michelle Jones,New Renee,2024-06-21
+C235,Steven Patel,New Christophermouth,2024-09-25
+C236,James Harrison,North Theresa,2025-06-27
+C237,Kimberly King,Vargasbury,2025-10-24
+C238,Megan Bailey,Mayostad,2026-02-11
+C239,John Lopez,New Justinfort,2025-10-16
+C240,Jonathan Delgado,Evanschester,2025-12-18
+C241,Matthew Bolton,Jacobhaven,2025-08-03
+C242,Megan Harvey,Lindsaymouth,2024-06-21
+C243,Julie Harris,New Howardside,2024-12-05
+C244,Kristin Moore,West Micheletown,2025-11-12
+C245,Samantha Allen,North Madison,2024-06-02
+C246,Laura Henry,Roymouth,2024-05-20
+C247,Dale Whitehead,Stevenfurt,2024-11-02
+C248,Julie Smith,Lake Kristin,2024-07-23
+C249,Anne Blevins,Staceymouth,2025-08-08
+C250,Jason Gutierrez,Watkinschester,2024-12-24
+C251,Kevin Hale,South Maryberg,2024-07-29
+C252,Melvin Gutierrez,Hannahville,2026-01-23
+C253,Robert Bailey,Lewisburgh,2025-07-28
+C254,Jessica Clark DVM,East Dana,2026-01-30
+C255,Lisa Leon,Port Dianastad,2024-10-27
+C256,Joan Jones,North Donna,2025-03-18
+C257,Janet Shepherd,Nashville,2025-03-10
+C258,Laura Rogers,Port Kathryn,2025-07-19
+C259,Erin Butler,New Jason,2026-01-16
+C260,Alexis Parker,Johnmouth,2024-06-10
+C261,Darren Day,New Christopher,2024-06-27
+C262,Laura Armstrong,South Jesseshire,2024-03-24
+C263,Albert Acosta,South Scottland,2025-09-02
+C264,Patricia Frey PhD,East Thomaston,2025-11-16
+C265,Marie Cuevas,New Sydneyville,2025-10-11
+C266,Bryan Robles,Jamesberg,2025-06-05
+C267,Lauren Miller,Thomastown,2026-01-24
+C268,Elijah Gross,West Mallorybury,2025-06-08
+C269,Albert Hill,Waltersstad,2026-01-28
+C270,Autumn Allen,South Antonioland,2024-04-21
+C271,Kristina Brown,Christinaview,2026-03-02
+C272,Angela Franco,Lake Eric,2025-12-18
+C273,Tonya Johnson,Mitchellbury,2025-06-03
+C274,Patricia Martin,Davidfurt,2024-06-12
+C275,James Patrick,Arielshire,2024-05-21
+C276,Joshua Bailey,West Richard,2024-11-24
+C277,Douglas Chambers,Bartonberg,2025-02-20
+C278,Jennifer Diaz,Port Lindseyview,2025-06-23
+C279,Bruce Gibson,Pottsburgh,2024-11-28
+C280,Nicole Moyer,New Jessicachester,2025-07-02
+C281,Mark Brady,East Danielmouth,2024-09-21
+C282,Heather Lee,Johnsonside,2025-09-13
+C283,Amanda Bishop,Lake Dawnmouth,2024-12-06
+C284,Robert Jones,Frankside,2025-07-17
+C285,Aaron Estrada,Parrishfurt,2024-08-05
+C286,Robin Martinez,East Angela,2024-10-07
+C287,Sara Harper,West Tammyberg,2025-06-14
+C288,Tyler Clark,Jacobmouth,2025-03-28
+C289,Michael Meyer,South Christinachester,2026-01-25
+C290,Todd Cross,Durhamfort,2024-08-30
+C291,Joseph Petersen,Port Matthew,2024-07-18
+C292,Caroline Morales,West Keithland,2024-09-14
+C293,Michael Barrera,East Joseph,2024-05-21
+C294,Jennifer Thomas,Rodriguezbury,2025-03-04
+C295,Justin Hernandez,Lake Donaldport,2024-04-10
+C296,Lisa Clark,New Juan,2026-03-04
+C297,Belinda Norton,West Nancyfort,2025-04-27
+C298,Latoya Woods,Catherinebury,2024-05-01
+C299,Shane Frost,East Yvonnetown,2026-02-27
+C300,Gregory Mejia,Williamsberg,2026-01-30

@@ -1,0 +1,3 @@
+pandas  # create tables
+numpy   # generate random values
+faker   # generate realistic names/cities
